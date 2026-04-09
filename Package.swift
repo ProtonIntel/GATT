@@ -28,8 +28,8 @@ var package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/PureSwift/Bluetooth.git",
-            from: "7.2.0"
+            url: "https://github.com/ProtonIntel/Bluetooth.git",
+            branch: "atterror-struct"
         )
     ],
     targets: [
